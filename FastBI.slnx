@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FastBI.API/FastBI.API.csproj" />
+  <Project Path="FastBI.Application/FastBI.Application.csproj" />
+  <Project Path="FastBI.Domain/FastBI.Domain.csproj" />
+  <Project Path="FastBI.Infrastructure.CrossCutting/FastBI.Infrastructure.CrossCutting.csproj" />
+  <Project Path="FastBI.Infrastructure/FastBI.Infrastructure.csproj" />
+</Solution>

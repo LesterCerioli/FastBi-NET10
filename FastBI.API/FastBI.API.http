@@ -1,0 +1,6 @@
+@FastBI.API_HostAddress = http://localhost:5115
+
+GET {{FastBI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
